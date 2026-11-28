@@ -298,6 +298,13 @@ label therapy:
     b "the therapy was sucessful!"
     s "but I don't feel better."
     b "give it at least a day."
+    s "uh."
+    menu:
+        "act angry":
+            s "I didn't agree to being knocked out."
+            b "it's okay sonny. You are still confused."
+            s "she walks away, leaving you even more confused than before."
+        "act calm":
 
 
     return
