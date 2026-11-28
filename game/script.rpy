@@ -35,6 +35,7 @@ define s = Character("Sonny")
 define g = Character("Granny")
 define c = Character("Clara")
 define b = Character("Bailey")
+define v = Character("Deep Voice")
 
 default kindness = 0
 default honesty = 0
@@ -131,12 +132,13 @@ label start:
     show doctor at center
     s "You wake up, energised for the day"
     s "after 6 years of training in university, your ready for your first day on the job, as a plastic surgeon"
-    s "You recived your uniform in the mail."
-    s "A white trenchcoat that reads 'New Dawn Studios'"
+    s "You don't have a uniform, so you find something from your past residency"
+    s "A simple, but clean white trenchcoat"
     s "This job is the best job in the world."
     s "new dawn is the plastic surgery place all of the celebrities go."
     s "so you can't be late for your first day!"
-    s "You get out of bed and rush to make some folded eggs and avocado"
+    s "You get out of bed and rush to 
+    make some folded eggs and avocado"
     s "you make yourself a cup of coffee and drink it as you rush out the door to get on the bus."
     scene bg bus with fade
     s "The bus is packed full, and smells bad, but you find an untaken seat sitting next to somebody."
@@ -260,12 +262,42 @@ label bus_ride:
     s "Why?"
     b "to make the experience personalised"
     s "ohh."
+    b "you will wake up in a therapy room. the expirence is intense, just warning you."
+    b "any questions?"
+    menu:
+        "what does it do exactly?":
+            s "so, what does this therapy do exactly"
+            b "It clears all negative energy. It basically rejuvinates you."
+            s "okay."
+            jump therapy
+        "do I have to do this?":
+            s "do I have to do this?"
+            b "staff policy. sorry."
+            s "okay."
+            jump therapy
+        "is this safe?":
+            b "yes, on the mostpart."
+            b "but if anything goes wrong, your technically in a hospital!"
+            jump therapy
+        "how does it work":
+            b "company secret."
+            b "You might get acsess to it the more you work here though."
+            jump therapy
+label therapy:
     scene bg therapy with fade
     s "You walk up to the room. It is filled with leds."
     s "You dought that this 'therapy' is going to do anything. there is no scientific evidence behind it, and it its just something popstars do for show."
     s "The lights turn off, and sprayers spray a gas"
     s "Then the darkness hits you"
     scene bg black with vpunch
+    s "You wake up in a medical bed."
+    s "Your body feels weak."
+    s "you try to get up, but you can't, your body is too weak"
+    b "you made it!"
+    s "what happened?"
+    b "the therapy was sucessful!"
+    s "but I don't feel better."
+    b "give it at least a day."
 
 
     return
