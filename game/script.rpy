@@ -184,6 +184,8 @@ label bus_ride:
     s "yeah."
     c "Okay, I will give you a quick tour, and then I will hand you on to doctor Bailey."
     s "Sounds good."
+    scene bg black with fade
+    scene bg reception with fade
     s "Clara walks you around the facilites. She shows you the break room, the surgery room, the consultation room, and finshes off by taking you to doctor Bailey."
     c "The studio is split up into 3 sections."
     c "First their is Surgery. Thats where we run all of our plastic surgery and botox ect sessions."
@@ -206,6 +208,8 @@ label bus_ride:
     s "Clara walks away 10m and hops on the phone. They talk for 5 minutes, but you can't hear what clara is saying."
     s "She walks back towards you"
     c "I'm so sorry for this inconvinience, but she wants you to sign your NDA before you come in to meet her. It is just company policy."
+    scene bg black with fade
+    scene bg reception with fade
     s "She walks you over to a small room with some comfortable seats and modern warm lighting."
     s "There is an Ipad on the desk in front of you."
     c "Just feel free to read through, and sign."
@@ -218,6 +222,7 @@ label bus_ride:
     c "I'm going to leave you here. Its just stragiht down the hall to the final door."
     s "Thanks so much for your help!"
     c "No worries. See you later."
+    scene bg reception with dissolve
     s "You keep walking to the end of the corridor, until you reach Baileys office."
     s "You walk inside."
     b "hey sonny!"
@@ -233,6 +238,8 @@ label bus_ride:
     s "You put on your pass."
     b "also you won't need that basic uniform your wearing. Please change into the one inside the change room"
     s "She points you in the direction of the changroom and you walk over to get changed."
+    scene bg black with fade
+    scene bg reception with fade
     s "The uniform is really nice."
     b "Okay, so your job is really broad. You will get a smart watch that tells you which job to take, and what section of the studios it is in."
     s "She hands you a really nice looking smartwatch."
@@ -259,7 +266,7 @@ label bus_ride:
     s "Okay"
     s "You tap your watch at the scanner point, and the door displays some text and opens."
     s "Welcome Sonny Song and Bailey Lincoln"
-    scene bg therapy_entry
+    scene bg therapy_entry with fade
     s "You walk through. You get to a closed corridor, with water at the end, like a river."
     b "You have to take of your shoes here"
     s "There is a small hole where you put your shoes."
@@ -301,6 +308,7 @@ label therapy:
     s "Then the darkness hits you"
     scene bg black with vpunch
     s "You wake up in a medical bed."
+    scene bg therapy with fade
     s "Your body feels weak."
     s "you try to get up, but you can't, your body is too weak"
     b "you made it!"
@@ -330,6 +338,7 @@ label therapy:
             jump post_immerse_studio
 
 label post_immerse_studio:
+    scene bg therapy with dissolve
     s "You lie in bed, as your body quickly recovers from the intense therapy."
     s "somebody hands you a drink."
     s "what is this?"
@@ -343,7 +352,9 @@ label post_immerse_studio:
         "keep resting and wait for bailey":
             $ pacience =+ 1
             s "you lie down in bed"
+            scene bg black with fade
             s "You have a quick nap."
+            scene bg therapy with fade
             s "You wake up with bailey next to you"
             b "ready to go to your first surgery with new dawn?"
             s "yes."
@@ -356,9 +367,11 @@ label post_immerse_studio:
             jump one_surgery
     
 label one_surgery:
+    scene bg reception with fade
     s "You walk over to the surgery rooms."
     s "You have good memory, so you don't get lost"
     s "when you arrive, you scan your watch and the door opens, welcoming you."
+    scene bg therapy with fade
     s "you walk inside the surgery room."
     s "this whole process feels very weird."
     s "the lack of supervision."
@@ -376,6 +389,8 @@ label one_surgery:
     a "we want you to learn so we will let you take the wheel"
     s "great!"
     s "you get all the equitpent you need out, and begin the surgery"
+    scene bg black with fade
+    scene bg therapy with fade
     s "everything goes sucessfully"
     s "dr richards and dr armstrong are very impressed with your skills"
     r "great job sonny!"
@@ -402,6 +417,7 @@ label one_surgery:
             jump post_first_surg
 
 label post_first_surg:
+    scene bg reception with fade
     s "your watch buzzes for you to go to your next surgery"
     s "but this time, its in the welness center."
     s "nice and easy"
@@ -421,11 +437,14 @@ label post_first_surg:
     s "or recived adiquete training"
     s "yet you feel like you have done this millions of times."
     s "you take them to the nda room, and have them sign it."
+    scene bg therapy_entry with fade
     s "then you take them to the entrance, and then leave them their to rush to the other side."
     s "you havn't even done this part before, but you just know!"
+    scene bg therapy with fade
     s "you open the door, and see ajay in a bed, ready for you to wheel over to the recovery room."
     s "you repeat the process for sophie."
     s "its not your job to take care of their recovery."
+    scene bg reception with fade
     s "your watch buzzes, and its time for lunch."
     s "you go to the cafetira."
     s "all of the food looks so delicous."
@@ -456,6 +475,8 @@ label lunch_f:
     s "meet us at the coffee at 5pm."
     s "5 hours from now, one hour after your shift."
     s "you just have to keep working."
+    scene bg black with fade
+    scene bg reception with fade
     s "you take a few more appointments, all of them consults-no actual action, and just get to the end of the day."
     jump post_lunch
 
@@ -469,10 +490,13 @@ label lunch:
             s "you eat your lunch, alone."
             s "it tastes worse with no freinds.."
             s "you leave lunch full with food, but your really tired"
+            scene bg black with fade
+            scene bg reception with fade
             s "you take a few more appointments, all of them consults-no actual action, and just get to the end of the day."
             jump post_lunch
     
 label post_lunch:
+    scene bg reception with fade
     s "the day finally ends"
     if freinds == True:
         s "you walk over to the cafe, but your early. Do you work on some work on your laptop, work on a hobby, or scroll"
@@ -490,12 +514,15 @@ label post_lunch:
                 s "you loose a few brain cells, but who cares!"
                 jump cafe
 label cafe:
+    scene bg reception with fade
     s "it is 5, and dr richards and dr armstrong walk through the door."
     s "they sit next to you."
     s "are you going to explain yourself?"
     r "no time. but we will try."
     r "the immerse studio is brainwashing -BANG!"
+    scene bg black with vpunch
     s "a group of suited men shoot at your new freinds."
+    scene bg reception with dissolve
     s "you duck and run away, behind the coffee counter"
     s "the shooting dies down, and you slowly walk out of the shop with everyone else"
     s "Dr armstrong lies flat, dead. She has been shot in the head."
@@ -521,14 +548,20 @@ label cafe:
     s "A stream of paramedics came out, helping everyone who was injured."
     w "I think your good to go, I will just grab your phone number for interrogation later."
     s "You sort out the process, and head back to your house."
+    scene bg bedroom with fade
     s "it is 9:00, and you are exausted from the day, so you just fall asleep on your bed."
+    scene bg black with fade
+    scene bg bedroom with fade
     s "You wake up, exausted."
     s "You look at your new watch. Its 8:30!"
     s "You quickly get changed and run out of the house, no time to change."
+    scene bg bus with fade
     s "You run to work, because missed the bus, and one comes every hour."
+    scene bg reception with fade
     s "You make it to work late."
     s "You watch buzzes."
     s "GO TO BAILEYS OFFICE IMMIDEATLEY"
+    scene bg reception with fade
     s "You walk over to her office. She is sitting in their alone."
     b "hey sonny, how are you?"
     s "okay."
@@ -549,9 +582,42 @@ label cafe:
             b "Are you feeling okay?"
             menu:
                 "Feeling Happy":
+                    s "I am feeling good. I didn't really know them."
+                    b "Them?"
+                    s "Yeah, Dr Armstrong also ran away after the shooting."
+                    b "oh, wow. I didn't know this?"
                 "Feeling Sad":
-                "Feeling Tired"
+                    s "I am feeling so sad."
+                    s "I didn't really know doctor armstrong, but It is still someone who died. An innocent soul."
+                    b "Would you like a session in the immerse studio?"
+                    s "Your body instantly uplifts. You don't know what it is, but you feel drawn to the idea of going back into the immerse studio."
+                    s "Something about it feel so appealing."
+                    s "yes!"
+                    s "baileys eyes light up."
+                    s "I will take you over right now."
+                    scene bg therapy_entry with fade
+                    s "She takes you over to the studio, and you do the same as yesterday."
+                    scene bg black with vpunch
+                    scene bg therapy with fade
+                    s "You wake up in the bed again, feeling weak."
+                    b "How did that go?"
+                    s "same as yesterday."
+                    b "great."
+                    b "are you ready for work?"
+                    s "I think so."
+                    b "oh, and um, if you have any problems, please just come to my office."
+                    s "great!"
+                    scene bg reception with fade
+                    s "Your watch buzzes for you to go to your next appointment. This time though, it is working in paperwork."
+                    s "you walk over to the office pod that you have been instructed to go to."
+                    s "Inside, there is a a drawer. It is locked. You try tapping your watch against it to open it."
+                    s "ACESS DENIED."
+                    s "this must be a mistake."
+                    s "You to open the drawer with force."
+                    # maybeeee add a minigame here?
+                    s "the"
 
+                "Feeling Tired"
             
     return
 # end of the story nooooo
