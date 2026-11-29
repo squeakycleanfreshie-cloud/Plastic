@@ -57,6 +57,7 @@ default pacience = 0
 default loyalty = 0
 default freinds = False
 default optimism = 0
+default healthy = 0
 
 image bg bedroom = im.Scale("images/bg bedroom.jpg", 1920, 1080)
 image bg bus = im.Scale("images/bg bus.jpg", 1920, 1080)
@@ -748,6 +749,89 @@ label day2:
     s "thats good."
     i "how did you get into this industry?"
     s "I don't really know. My parents used to be plastic surgeons, and I just followed in their footsteps."
-        
+    i "I did the same thing, I want to become an actor too!"
+    s "thats so cool!"
+    s "i bet your freinds must be so jealous."
+    i "I don't really have many freinds."
+    s "what!"
+    s "your so cool though!"
+    i "To you, but not to teen girls. they can be so mean."
+    s "I understand. I used to be friends with some girls, but one day, they just ghosted me."
+    i "for no reason?"
+    s "for no reason. I ssaw them around, and it was really aquard. "
+    s "but now i am sucessful, and happy and thriving."
+    i "thats cool."
+    scene bg black with fade 
+    s "it is lunch time, so you go the the canteen."
+    s "what food do you pick?"
+    s "main"
+    menu:
+        "chicken parm":
+            s "yum"
+            jump side
+        "healthy tofu bao buns":
+            $ healthy += 1
+            s "yum"
+            jump side
+        "pad thai":
+            s "yum"
+            jump side
+label side:
+    "pick your side"
+    menu:
+        "salad":
+            $ healthy += 1
+            "yum"
+            jump dessert
+        "garlic bread":
+            "yum"
+            $ healthy -= 1
+            jump dessert
+        "rice":
+            "yum"
+            jump dessert
+        "grilled corn":
+            "yuum"
+            jump dessert
+
+label dessert:
+    "pick your dessert"
+    menu:
+        "low cal rice pudding":
+            $ healthy += 1 
+            "yum"
+            jump lunchies
+        "creme caramel":
+            $ healthy -= 1
+            "yum"
+            jump lunchies
+        "carrot cake":
+            "yum"
+            jump lunchies
+
+label lunchies:
+        s "you sit by yourself and eat your lunch. It tastes good, just how you enjoy it."
+        s "Your watch beeps, and your off to your next appointment."
+        s "for some reason, it is the same people as you did for the immerse studio."
+        s "Sophia and Ajay"
+        so "Hi Sonny! Me and my boyfreind loved the immerse studio yesterday so much, that we decided we wanted to do it again!"
+        s ""
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     return
 # end of the story nooooo
