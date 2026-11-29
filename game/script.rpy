@@ -465,9 +465,44 @@ label lunch:
         "stay where you are":
             s "you eat your lunch, alone."
             s "it tastes worse with no freinds.."
+            s "you leave lunch full with food, but your really tired"
+            s "you take a few more appointments, all of them consults-no actual action, and just get to the end of the day."
             jump post_lunch
     
 label post_lunch:
-    s "ayyy"
+    s "the day finally ends"
+    if freinds == True:
+        s "you walk over to the cafe, but your early. Do you work on some work on your laptop, work on a hobby, or scroll"
+        menu:
+            "work":
+                s "you open your laptop, and refresh your knowledge on something you forgot."
+                s "the time passes quickly"
+                jump cafe
+            "hobby":
+                s "you open the game your coding, and design an extra level."
+                s "it is fun, and you learned something."
+                jump cafe
+            "scroll":
+                s "you get out your phone and just doomscroll on your phone."
+                s "you loose a few brain cells, but who cares!"
+                jump cafe
+label cafe:
+    s "it is 5, and dr richards and dr armstrong walk through the door."
+    s "they sit next to you."
+    s "are you going to explain yourself?"
+    r "no time. but we will try."
+    r "the immerse studio is brainwashing -BANG!"
+    s "a group of suited men shoot at your new freinds."
+    s "you duck and run away, behind the coffee counter"
+    s "the shooting dies down, and you slowly walk out of the shop with everyone else"
+    s "Dr armstrong lies flat, dead. She has been shot in the head."
+    s "Dr richards sits next to her, visibly huting and in pain. She just got shot in the arm."
+    s "She looks up at you"
+    r "its them."
+    s "who?"
+    r "them. They knew."
+    s "you pull out your phone, and call the police"
+    s "The police and ambulance arrive,"
+            
     return
 # end of the story nooooo
