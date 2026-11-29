@@ -44,6 +44,7 @@ define so = Character("Sophia")
 define aj = Character("Ajay")
 define p = Character("Policeman")
 define w = Character("Policewoman")
+define t = Charcter("Dr Charleston")
 
 default kindness = 0
 default honesty = 0
@@ -574,6 +575,13 @@ label cafe:
     b "what happened? the police are keeping it confidential."
     menu:
         "Lie":
+            s "I don't really know. We just caught up for coffee, and then a shooter came I guess."
+            b "the state of america at the moment"
+            s "yes. It is devastating."
+            b "You should be free to go to work now!"
+            s "thanks for cheking in"
+            b "no problem, its my job."
+            jump day2
 
         "Tell the truth":
             s "they wanted to meet me to tell me something."
@@ -586,6 +594,11 @@ label cafe:
                     b "Them?"
                     s "Yeah, Dr Armstrong also ran away after the shooting."
                     b "oh, wow. I didn't know this?"
+                    s "yeah."
+                    b "you should be able to go to work now!"
+                    scene bg black with fade
+                    jump day2
+
                 "Feeling Sad":
                     s "I am feeling so sad."
                     s "I didn't really know doctor armstrong, but It is still someone who died. An innocent soul."
@@ -608,27 +621,65 @@ label cafe:
                     b "oh, and um, if you have any problems, please just come to my office."
                     s "great!"
                     scene bg reception with fade
-                    s "Your watch buzzes for you to go to your next appointment. This time though, it is working in paperwork."
-                    s "you walk over to the office pod that you have been instructed to go to."
-                    s "Inside, there is a a drawer. It is locked. You try tapping your watch against it to open it."
-                    s "ACESS DENIED."
-                    s "this must be a mistake."
-                    s "You to open the drawer with force."
-                    # maybeeee add a minigame here?
-                    s "the drawer pops open. But you would have never expected what is inside to be inside."
-                    s "there are loads and loads of hyperrealistic silicone faces."
-                    s "each one has a tag, and then a photo of the customer."
-                    s "most of them you don't recognise but one is of somebody famous."
-                    s "Kim Kardashian?"
-                    s "You know she likes to come to this cliniqe."
-                    s "there is also a case file for each mould."
-                    s "You dig through, until you find the one linked to kim kardashian."
-                    s "Sudennly it gets a lot weirder."
-                    s "The folder has all of her behaviours mapped out, all of her memories, all of her beleifes and hobbys"
-                    s "a full analisis."
-                    s "The same goes for everysingle mould inside the drawer. A good 15 people. "
+                    jump day2
 
-                "Feeling Tired"
-            
+                "Feeling Tired":
+                    s "I am just exausted."
+                    b "Makes sense. Most customers after having the immerse studio are exaused, but you probably already knew that."
+                    s "bailey"
+                    b "yes."
+                    s "how come I just know everything?"
+                    b "you must just be a quick learner!"
+                    s "no. but I had like no training."
+                    b "everythings really easy to do, I knew you could do it."
+                    s "She promptly ends the conversation and walks away"
+                    scene bg black with fade
+                    jump day2
+
+
+label day2:
+    s "Your watch buzzes for you to go to your next appointment. This time though, it is working in paperwork."
+    s "you walk over to the office pod that you have been instructed to go to."
+    s "Inside, there is a a drawer. It is locked. You try tapping your watch against it to open it."
+    s "ACESS DENIED."
+    s "this must be a mistake."
+    s "You to open the drawer with force."
+    # maybeeee add a minigame here?
+    s "the drawer pops open. But you would have never expected what is inside to be inside."
+    s "there are loads and loads of hyperrealistic silicone faces."
+    s "each one has a tag, and then a photo of the customer."
+    s "most of them you don't recognise but one is of somebody famous."
+    s "Kim Kardashian?"
+    s "You know she likes to come to this cliniqe."
+    s "there is also a case file for each mould."
+    s "You dig through, until you find the one linked to kim kardashian."
+    s "Sudennly it gets a lot weirder."
+    s "The folder has all of her behaviours mapped out, all of her memories, all of her beleifes and hobbys"
+    s "a full analisis."
+    s "The same goes for everysingle mould inside the drawer. A good 15 people. "
+    s "what?"
+    s "this is so odd."
+    s "on the final page though, it reads status: fully replaced."
+    s "you spot someone coming, and quickly close the draw with all the stuff"
+    t "Hello, I think I'm supposed to be here."
+    s "sorry, I think my watch made a mistake."
+    t "the watches never make a mistake"
+    s "want to see?"
+    t "your new right? this is my office."
+    s "you show him your watch and he looks suprised."
+    t "you {i}are{/i} here?"
+    t "I mean then I guess we both have to work here."
+    s "could it be a mistake?"
+    t "the watch never makes mistakes."
+    t "I would trust my life on that watch."
+    s "okay."
+    s "the doctor walks into the tiny pod, and sits next to you."
+    s "there isn't much space, so it is pretty cramped."
+    s "whats your name?"
+    t "charlseton. What about you?"
+    s "sonny. What do you work?"
+    t "i am the guest relations executive. I just manage all of the high level clients, and make sure they are having a good time."
+
+    
     return
 # end of the story nooooo
