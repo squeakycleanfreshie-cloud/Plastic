@@ -36,6 +36,7 @@ define g = Character("Granny")
 define c = Character("Clara")
 define b = Character("Bailey")
 define v = Character("Deep Voice")
+define l = Character("Lana")
 
 default kindness = 0
 default honesty = 0
@@ -304,8 +305,45 @@ label therapy:
             s "I didn't agree to being knocked out."
             b "it's okay sonny. You are still confused."
             s "she walks away, leaving you even more confused than before."
+            $ kindness =- 1
+            jump post_immerse_studio
         "act calm":
+            s "that was really weird."
+            b "yeah, its a very confusing experience. but its eye opening."
+            s "wow."
+            b "I'm going to let you rest. I'll be back in an hour, and you can get to work!"
+            s "sounds good."
+            b "also, if your watch gives you a job before I come back, feel free to take it."
+            b "The watch reads your heart, as I said earlier and knows when your ready."
+            s "okay."
+            $ kindness =+ 1
 
+            jump post_immerse_studio
+
+label post_immerse_studio:
+    s "You lie in bed, as your body quickly recovers from the intense therapy."
+    s "somebody hands you a drink."
+    s "what is this?"
+    l "welness elixr. Helps your skin"
+    s "Thankyou."
+    s "You drink it. The drink is bright orange, like watered down orange juice."
+    s "but it tastes really bad, but you force yourself to drink it."
+    s "your watch buzzes. you look down at it"
+    s "GO TO PLASTIC SURGERY STUDIO FOR RHINOPLASTY SURGERY"
+    menu:
+        "keep resting and wait for bailey":
+            $ pacience =+ 1
+            s "you lie down in bed"
+            s "You have a quick nap."
+
+
+        "go to the surgery":
+            $ pacience =- 1
+            jump one_surgery
+    
+label one_surgery:
+    s "You walk over to the surgery rooms."
+    s "You have good memory, so you don't get lost"
 
     return
 # end of the story nooooo
