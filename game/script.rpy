@@ -615,7 +615,18 @@ label cafe:
                     s "this must be a mistake."
                     s "You to open the drawer with force."
                     # maybeeee add a minigame here?
-                    s "the"
+                    s "the drawer pops open. But you would have never expected what is inside to be inside."
+                    s "there are loads and loads of hyperrealistic silicone faces."
+                    s "each one has a tag, and then a photo of the customer."
+                    s "most of them you don't recognise but one is of somebody famous."
+                    s "Kim Kardashian?"
+                    s "You know she likes to come to this cliniqe."
+                    s "there is also a case file for each mould."
+                    s "You dig through, until you find the one linked to kim kardashian."
+                    s "Sudennly it gets a lot weirder."
+                    s "The folder has all of her behaviours mapped out, all of her memories, all of her beleifes and hobbys"
+                    s "a full analisis."
+                    s "The same goes for everysingle mould inside the drawer. A good 15 people. "
 
                 "Feeling Tired"
             
