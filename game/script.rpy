@@ -42,6 +42,8 @@ define r = Character("Dr Richards")
 define k = Character("Dr Katz")
 define so = Character("Sophia")
 define aj = Character("Ajay")
+define p = Character("Policeman")
+define w = Character("Policewoman")
 
 default kindness = 0
 default honesty = 0
@@ -51,6 +53,7 @@ default humility = 0
 default pacience = 0
 default loyalty = 0
 default freinds = False
+default optimism = 0
 
 image bg bedroom = im.Scale("images/bg bedroom.jpg", 1920, 1080)
 image bg bus = im.Scale("images/bg bus.jpg", 1920, 1080)
@@ -501,8 +504,54 @@ label cafe:
     r "its them."
     s "who?"
     r "them. They knew."
+    s "Who is them?"
+    r "The Bosses! The Owners!"
+    s "of who?"
+    r "you can't be more cluless, can't you."
+    r "its all linked, new dawn studios and everything."
+    r "but I can't tell you any more, otherwise you'll be dead, like Dr Armstrong"
+    r "I have to get out of here."
+    s "at this point tears are streaming down her face, as she runs away."
+    r "all you have to do is link the dots."
+    s "she runs away, but some people are still hurt from the shooting."
     s "you pull out your phone, and call the police"
-    s "The police and ambulance arrive,"
+    s "The police and ambulance arrive promptly."
+    w "What happened?"
+    s "There was a shooting. My freind got shot, I think she is gone, but their are lots of people who also got hit."
+    s "A stream of paramedics came out, helping everyone who was injured."
+    w "I think your good to go, I will just grab your phone number for interrogation later."
+    s "You sort out the process, and head back to your house."
+    s "it is 9:00, and you are exausted from the day, so you just fall asleep on your bed."
+    s "You wake up, exausted."
+    s "You look at your new watch. Its 8:30!"
+    s "You quickly get changed and run out of the house, no time to change."
+    s "You run to work, because missed the bus, and one comes every hour."
+    s "You make it to work late."
+    s "You watch buzzes."
+    s "GO TO BAILEYS OFFICE IMMIDEATLEY"
+    s "You walk over to her office. She is sitting in their alone."
+    b "hey sonny, how are you?"
+    s "okay."
+    b "i just wanted to have a little mental health check on you."
+    s "cool"
+    b "do you know about what happened to one of our surgeons?"
+    b "Dr Armstrong."
+    s "actually. Yes. I was with them."
+    b "what!"
+    b "what happened? the police are keeping it confidential."
+    menu:
+        "Lie":
+
+        "Tell the truth":
+            s "they wanted to meet me to tell me something."
+            b "and, what did they tell you."
+            s "nothing. she got murdered before she could tell me."
+            b "Are you feeling okay?"
+            menu:
+                "Feeling Happy":
+                "Feeling Sad":
+                "Feeling Tired"
+
             
     return
 # end of the story nooooo
