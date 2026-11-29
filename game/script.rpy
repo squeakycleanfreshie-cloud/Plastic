@@ -45,6 +45,7 @@ define aj = Character("Ajay")
 define p = Character("Policeman")
 define w = Character("Policewoman")
 define t = Charcter("Dr Charleston")
+define c = Character("Chris")
 
 default kindness = 0
 default honesty = 0
@@ -679,6 +680,42 @@ label day2:
     t "charlseton. What about you?"
     s "sonny. What do you work?"
     t "i am the guest relations executive. I just manage all of the high level clients, and make sure they are having a good time."
+    s "cool. I'm a new surgeon. I started yesterday."
+    t "good. I gotta get this work done, so it might be a bit auqard, but the watch always does stuff for a reason."
+    s "what do you mean?"
+    t "Ever since the watch lead me to my happy partner, Luca, I decided to put all my trust into it."
+    s "congratulations. How did it happen."
+    t "one day, it told me to go to a cafe after work."
+    s "we are supposed to listen to this thing outside of work?"
+    t "yes, did bailey not tell you? The watch always stays on."
+    s "wow. So many rules."
+    t "yes, but its new dawn studios. This is the best job in the world! I wake up every single day, happy."
+    s "uhh."
+    s "you look down at your computer, and continue working on the paperwork for the past appointments you did, and got some paperwork ready for the upcoming."
+    s "your watch buzzes, alerting you to go to the welness studio."
+    s "I gotta go."
+    t "see you!"
+    s "you walk out and head over to the welness studio."
+    s "you see you have been assined a partner"
+    s "it is doctor armstrong?!"
+    s "doctor Richards stands at the meeting spot, waiting for you"
+    s "hey!"
+    r "hello, what was your name again, sonny right?"
+    s "I though you ran away?"
+    r "i do not know what you are talking about, sorry."
+    s "what?"
+    r "lets just get this done."
+    r "this customer is a high level client, meaning we have to treat them with special care."
+    s "is it someone famous?"
+    r "I cannot disclose that."
+    s "I'm gonna find out anyway."
+    s "also, why are you acting so weird?"
+    r "I'm not weird."
+    s "you walk over to the client meeting spot. The client is chris hemsworth!"
+    s "hello sir, my name is sonny and I will be taking through your peptide tint therapy."
+    
+    
+
 
     
     return
