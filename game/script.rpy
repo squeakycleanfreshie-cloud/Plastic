@@ -46,6 +46,7 @@ define p = Character("Policeman")
 define w = Character("Policewoman")
 define t = Charcter("Dr Charleston")
 define c = Character("Chris")
+define i = Character("India")
 
 default kindness = 0
 default honesty = 0
@@ -713,10 +714,40 @@ label day2:
     r "I'm not weird."
     s "you walk over to the client meeting spot. The client is chris hemsworth!"
     s "hello sir, my name is sonny and I will be taking through your peptide tint therapy."
-    
-    
-
-
-    
+    c "amazing mate! Lets get this."
+    c "I'm doing this with my daughter, is that okay."
+    s "that is fine."
+    s "you lead them into the welness studio, get them comfortable and sitting down, and begin the treatment."
+    s "you take chris, and dr richards takes his daughter to compelete the treatment"
+    s "this treatment is more simple, but it does involve needles."
+    s "unlike your last treatment, this one goes less smoother."
+    s "it turns out chris is scared of needles."
+    s "you keep apologising, even though it is not your fault."
+    c "no, don't worry mate, this is my fault. I shouldn't have said yes when India brought it up."
+    i "sorry dad."
+    c "no its also not your fault, its your birthday,  love."
+    s "you keep working through the treatment, until eveutnally both of you are finished."
+    r "would you guys like a free treatment in the immerse studio?"
+    c "whats that?"
+    r "it is our immersive studio that brings your body into balance. It really a magical experience."
+    c "what do you think, india?"
+    r "unfortunatley the immerse studio is 18+. But don't worry we will take inda to do something special while doing it."
+    c "how long does it take?"
+    r "around an hour."
+    i "you should do it dad."
+    c "Okay, I'm listening to india today, so I guess that is what we are doing!"
+    r "good to hear."
+    r "sonny will take india."
+    s "you take india, and ask her what she wants to do."
+    i "what do you think?"
+    s "i could give you a facial?"
+    i "sounds good."
+    s "you take her to the facial room, and begin the process."
+    s "so whats it like having chris hemsworth as a dad?"
+    i "it is good. The only bad thing is that he isn't home often, but I can live with that."
+    s "thats good."
+    i "how did you get into this industry?"
+    s "I don't really know. My parents used to be plastic surgeons, and I just followed in their footsteps."
+        
     return
 # end of the story nooooo
