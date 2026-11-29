@@ -37,6 +37,9 @@ define c = Character("Clara")
 define b = Character("Bailey")
 define v = Character("Deep Voice")
 define l = Character("Lana")
+define a = Character("Dr Armstrong")
+define r = Character("Dr Richards")
+define k = Character("Dr Katz")
 
 default kindness = 0
 default honesty = 0
@@ -45,6 +48,7 @@ default generosity = 0
 default humility = 0
 default pacience = 0
 default loyalty = 0
+default freinds = False
 
 image bg bedroom = im.Scale("images/bg bedroom.jpg", 1920, 1080)
 image bg bus = im.Scale("images/bg bus.jpg", 1920, 1080)
@@ -335,7 +339,12 @@ label post_immerse_studio:
             $ pacience =+ 1
             s "you lie down in bed"
             s "You have a quick nap."
-
+            s "You wake up with bailey next to you"
+            b "ready to go to your first surgery with new dawn?"
+            s "yes."
+            b "I have to leave, but I'm sure you will find your way over."
+            s "You hop out of bed, and then you"
+            jump one_surgery
 
         "go to the surgery":
             $ pacience =- 1
@@ -344,6 +353,40 @@ label post_immerse_studio:
 label one_surgery:
     s "You walk over to the surgery rooms."
     s "You have good memory, so you don't get lost"
-
+    s "when you arrive, you scan your watch and the door opens, welcoming you."
+    s "you walk inside the surgery room."
+    s "this whole process feels very weird."
+    s "the lack of supervision."
+    s "for all they know, I could be a really bad surgeon, and have no idea what I'm doing."
+    s "you wash your hands, and walk into the main room."
+    s "three other surgeons stand around the customer, getting their general anaesthetic ready."
+    s "hello"
+    r "hey!"
+    a "your the new surgeon right?"
+    s "yeah. My name is sonny."
+    a "great!"
+    r "are you new to the surgery world?"
+    s "yeah, this is my first job outside of my residency."
+    r "amazing."
+    a "we want you to learn so we will let you take the wheel"
+    s "great!"
+    s "you get all the equitpent you need out, and begin the surgery"
+    s "everything goes sucessfully"
+    s "dr richards and dr armstrong are very impressed with your skills"
+    r "great job sonny!"
+    a "your really talented"
+    s "thankyou guys!"
+    a "want to hang out with us at lunch?"
+    menu:
+        "sure":
+            $ freinds = True
+            s "sure"
+            a "amazing"
+            r "add us in as your buddies on your watch!"
+            s "huh?"
+            
+        "no thanks":
+            s "no thanks guys."
+            r "its alright."
     return
 # end of the story nooooo
