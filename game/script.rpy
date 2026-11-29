@@ -424,14 +424,50 @@ label post_first_surg:
     s "you repeat the process for sophie."
     s "its not your job to take care of their recovery."
     s "your watch buzzes, and its time for lunch."
+    s "you go to the cafetira."
+    s "all of the food looks so delicous."
+    s "you create a full plate."
     if freinds == True:
         jump lunch_f
     else:
         jump lunch
 
 label lunch_f:
-    s "you find a spot next to Dr armstrong and Richards"
+    s "you find a spot next to Dr armstrong and Dr Richards"
+    s "hey guys."
+    a "hey sonny!"
+    r "how was your second appointment?"
+    s "it was good..It just,"
+    s "how come i know {i}everything{/i}?"
+    s "your freinds faces switch expressions from happy to stern."
+    s "their voices change to a whisper."
+    r "we can't talk about this here."
+    r "but lets meet after work."
+    s "what?"
+    s "why are you guys acting so weird?"
+    a "don't talk about it. they are listening."
+    s "what?"
+    r "this will make sense later"
+    s "the rest of the lunch, you eat in silence."
+    s "when your break is over, dr richard hands you a note."
+    s "meet us at the coffee at 5pm."
+    s "5 hours from now, one hour after your shift."
+    s "you just have to keep working."
+    s "you take a few more appointments, all of them consults-no actual action, and just get to the end of the day."
+    jump post_lunch
 
 label lunch:
+    s "you sit down at a bench to eat it."
+    s "you spot the surgeons you worked with before."
+    menu:
+        "sit with them":
+            jump lunch_f
+        "stay where you are":
+            s "you eat your lunch, alone."
+            s "it tastes worse with no freinds.."
+            jump post_lunch
+    
+label post_lunch:
+    s "ayyy"
     return
 # end of the story nooooo
