@@ -40,6 +40,8 @@ define l = Character("Lana")
 define a = Character("Dr Armstrong")
 define r = Character("Dr Richards")
 define k = Character("Dr Katz")
+define so = Character("Sophia")
+define aj = Character("Ajay")
 
 default kindness = 0
 default honesty = 0
@@ -380,13 +382,56 @@ label one_surgery:
     menu:
         "sure":
             $ freinds = True
+            $ kindness =+ 1
             s "sure"
             a "amazing"
             r "add us in as your buddies on your watch!"
             s "huh?"
-            
+            r "when you add us, the algorith will scedule our lunch breaks at the same time"
+            s "cool!"
+            s "you add them in, and pack up."
+            jump post_first_surg
         "no thanks":
+            $ kindness =- 1
             s "no thanks guys."
             r "its alright."
+            s "your pack up the surgery room"
+            jump post_first_surg
+
+label post_first_surg:
+    s "your watch buzzes for you to go to your next surgery"
+    s "but this time, its in the welness center."
+    s "nice and easy"
+    s "you walk your way over to the entrance and meet your customers there."
+    aj "hello"
+    so "hey"
+    s "my name is sonny, and I will be taking you through the immerse studio today."
+    s "what are you guys names?"
+    aj "I'm ajay"
+    so "and i'm sophie."
+    s "great!"
+    s "you give them the breifing-that you somehow rembmer word for word."
+    s "all of a sudden you know exactly what to do."
+    s "like someone is giving you exact instincs on what to say and do."
+    s "yet, you find it so weird how much trust they have given you."
+    s "you have only been two the immerse studio once!"
+    s "or recived adiquete training"
+    s "yet you feel like you have done this millions of times."
+    s "you take them to the nda room, and have them sign it."
+    s "then you take them to the entrance, and then leave them their to rush to the other side."
+    s "you havn't even done this part before, but you just know!"
+    s "you open the door, and see ajay in a bed, ready for you to wheel over to the recovery room."
+    s "you repeat the process for sophie."
+    s "its not your job to take care of their recovery."
+    s "your watch buzzes, and its time for lunch."
+    if freinds == True:
+        jump lunch_f
+    else:
+        jump lunch
+
+label lunch_f:
+    s "you find a spot next to Dr armstrong and Richards"
+
+label lunch:
     return
 # end of the story nooooo
