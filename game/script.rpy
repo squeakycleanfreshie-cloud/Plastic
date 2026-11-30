@@ -65,6 +65,7 @@ image bg reception = im.Scale("images/reception.png", 1920, 1080)
 image bg therapy = im.Scale("images/therapy_room.png", 1920, 1080)
 image bg therapy_entry = im.Scale("images/therapy_entry.png", 1920, 1080)
 image bg black = im.Scale("images/black.png", 1920, 1080)
+image bg white = im.Scale("images/white.png", 1920, 1080)
 
 # start of AI section
 
@@ -873,6 +874,79 @@ label lunchies:
         r "just come."
         s "she grabs you by the arm and drags you down the stairs into her car."
         s "where are you taking me?"
+        r "secret."
+        s "tell me! what did i do?"
+        r "you didn't do anything."
+        s "you are getting more confused by the second."
+        s "the car stops as it arrives at the destination."
+        s "you get out. Your at new dawn studios"
+        s "this morning, it feels like its impossible to feel negative"
+        s "thanks for taking me to work!"
+        r "i am not taking you to work. Follow me."
+        s "you walk inside, as dr richards takes you to the immerse therapy room, and instructs you to go in"
+        scene white with vpunch
+        scene black with vpunch
+        scene white with vpunch
+        scene black with vpunch
+        r "Sonny, wake up"
+        s "you hear her voice, but you can't"
+        scene white with vpunch
+        scene black with vpunch
+        scene white with vpunch
+        scene black with vpunch
+        s "you slowly gain conciousness"
+        r "Sonny! We have to get out of here."
+        s "what happend?"
+        r "we stopped the virus from spreading through your head. Your not 'brainwashed' anymore."
+        s "what?"
+        s "i was happy. I was free. I was one with myself."
+        r "you were brainwashed. Thats what the immerse studio does. It brainwashes you."
+        s "Why should I trust you?"
+        s "you feel like normal, but miss the old feeling, and your old beleifs."
+        r "I saved you, sonny."
+        s "What?"
+        r "When you go to the immerse studio, they put a gas into the air. It is a mix of a drug that knocks you out, niccotine, for addiction, and a phycadelic to make the 'expeirice' "
+        r "then they put you into a surgery, that only the trusted surgeons do, where they alter your brain to make you how they want to make you."
+        r "and sometimes, they construct a doppleganger, to take over your life. And they kill you."
+        r "there are 50+ celebrites that they have made dopplegangers for."
+        r "tom cruise, kim kardashian, and all of the people that have been here."
+        s "why?"
+        r "the dopplgangers transfer money to the new dawn studios account, in return for getting to live a celebrity life."
+        s "so can we expose them?"
+        r "no"
+        r "they kill anyone who knows. they are always watching. they killed dr armstrong."
+        r "they tried to kill me, and are trying to kill you."
+        s "what do you respond with"
+        menu:
+            "say you will die as long as you save lives":
+                s "i want to sacrifice myself"
+                r "call the police"
+                jump big_choice
+            "say you want to keep working and don't care":
+                s "i want to keep working for them. It is a good job, and I don't really care"
+                r "you can't be serious sonny. I know your a good guy, are you sure you want to do this."
+                menu:
+                    "no":
+                        jump big_choice
+                    "no - its the only choice":
+                        jump big_choice
+            "say you don't know what to do":
+                s "I don't know what to do?" 
+                s "I'm just a person"
+                s "what can I do?"
+                r "call the police."
+                s "that is so useless."
+                s "one person can't do anything against a massive corporation."
+                s "its useless. I want to help, but I don't see the point if I am going to die for so reason."
+                r "just try"
+                jump big_choice
+jump big_choice:
+    s "you get out your phone, hands trembling."
+    s "you open the phone app"
+    s "you type in"
+    s "0"
+    s "0"
+    s "0"
 
     return
 # end of the story nooooo
