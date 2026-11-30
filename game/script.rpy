@@ -815,23 +815,38 @@ label lunchies:
         s "for some reason, it is the same people as you did for the immerse studio."
         s "Sophia and Ajay"
         so "Hi Sonny! Me and my boyfreind loved the immerse studio yesterday so much, that we decided we wanted to do it again!"
-        s ""
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        s "Great! Lets do the same again."
+        s "while you walk over, you ask them a few questions."
+        s "so, what did you like about it last time?"
+        so "i just felt so like, knowledgable after"
+        aj "yeah, it felt like all my stress just dissapeared away"
+        so "like burning a page of paper"
+        aj "thats so poetic darling."
+        s "But do you know What, exactly it did?"
+        so "i am in a really tough state right now, so I'm not qualified to talk about my expeirence"
+        aj "same."
+        s "But can you just describe it? I am really interested"
+        so "i would just rather keep my expereicne private"  
+        aj "yes, can we just get this overwith, I can't wait."
+        s "you take them to the entry, but can't help but notice how weird they are acting"
+        s "its like the expeirence changed them"
+        s "and now they are addicted to it?"
+        s "your watch tells you to leave the current pacient and move onto the next one"
+        s "you get the little apointment over with, and then it is time to go home"
+        s "when you get home, you research the studios history."
+        s "they did a good job of clearing anything negative off the interernet."
+        s "but you found a reddit post, from a deleted user with no upvotes or comments"
+        s "it reads:"
+        s "{i}i saved up years for the new dawn studios, for the immerse expereince because I heard that it would heal all greif and trauma.{/i}"
+        s "{i}when i payed and showed up, what I expereicned was a lot worse. I suspect they are drugging users, with their 'technology' and somehow altering their brains.{/i}"
+        s "{i}this process also results in the user being hooked, and addicted.{/i}"
+        s "{i}i don't know how to fight against this. They are a really big corporation, with stakeholders as ceos of apple{/i}"
+        s "{i}please share this, screenshot it, before it gets taken down.{/i}"
+        s "what!?"
+        s "my suspisions were not crazy?"
+        s "I'm not the only one who sees this."
+        s "i feel like their are two different things going on."
+        s "the silicone faces and the immerse studio."
+        s "how could they be linked?"
     return
 # end of the story nooooo
