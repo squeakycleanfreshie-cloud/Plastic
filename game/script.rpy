@@ -44,8 +44,8 @@ define so = Character("Sophia")
 define aj = Character("Ajay")
 define p = Character("Policeman")
 define w = Character("Policewoman")
-define t = Charcter("Dr Charleston")
-define c = Character("Chris")
+define t = Character("Dr Charleston")
+define ch = Character("Chris")
 define i = Character("India")
 
 default kindness = 0
@@ -144,7 +144,6 @@ screen sign_nda():
 
 label start:
     scene bg bedroom
-    show doctor at center
     s "You wake up, energised for the day"
     s "after 6 years of training in university, your ready for your first day on the job, as a plastic surgeon"
     s "You don't have a uniform, so you find something from your past residency"
@@ -152,8 +151,7 @@ label start:
     s "This job is the best job in the world."
     s "new dawn is the plastic surgery place all of the celebrities go."
     s "so you can't be late for your first day!"
-    s "You get out of bed and rush to 
-    make some folded eggs and avocado"
+    s "You get out of bed and rush to make some folded eggs and avocado"
     s "you make yourself a cup of coffee and drink it as you rush out the door to get on the bus."
     scene bg bus with fade
     s "The bus is packed full, and smells bad, but you find an untaken seat sitting next to somebody."
@@ -201,8 +199,8 @@ label bus_ride:
     c "We run luxury immersive wellness sessions. I can't take you their until you sign your NDA at the end of this tour."
     s "Why?"
     c "The immerse studio is made using state of the art technology. We can't have it leaked to the outside."
-    c "She continues to take you to everywhere."
-    c "Eventually the tour finishes."
+    s "She continues to take you to everywhere."
+    s "Eventually the tour finishes."
     c "thats the Facilities!"
     s "Wow, they are so beautiful"
     c "Yeah, they are. I am now going to take to you doctor Bailey."
@@ -327,7 +325,7 @@ label therapy:
             s "I didn't agree to being knocked out."
             b "it's okay sonny. You are still confused."
             s "she walks away, leaving you even more confused than before."
-            $ kindness =- 1
+            $ kindness -= 1
             jump post_immerse_studio
         "act calm":
             s "that was really weird."
@@ -338,7 +336,7 @@ label therapy:
             b "also, if your watch gives you a job before I come back, feel free to take it."
             b "The watch reads your heart, as I said earlier and knows when your ready."
             s "okay."
-            $ kindness =+ 1
+            $ kindness += 1
 
             jump post_immerse_studio
 
@@ -355,7 +353,7 @@ label post_immerse_studio:
     s "GO TO PLASTIC SURGERY STUDIO FOR RHINOPLASTY SURGERY"
     menu:
         "keep resting and wait for bailey":
-            $ pacience =+ 1
+            $ pacience += 1
             s "you lie down in bed"
             scene bg black with fade
             s "You have a quick nap."
@@ -368,7 +366,7 @@ label post_immerse_studio:
             jump one_surgery
 
         "go to the surgery":
-            $ pacience =- 1
+            $ pacience -= 1
             jump one_surgery
     
 label one_surgery:
@@ -405,7 +403,7 @@ label one_surgery:
     menu:
         "sure":
             $ freinds = True
-            $ kindness =+ 1
+            $ kindness += 1
             s "sure"
             a "amazing"
             r "add us in as your buddies on your watch!"
@@ -415,7 +413,7 @@ label one_surgery:
             s "you add them in, and pack up."
             jump post_first_surg
         "no thanks":
-            $ kindness =- 1
+            $ kindness -= 1
             s "no thanks guys."
             r "its alright."
             s "your pack up the surgery room"
@@ -490,6 +488,7 @@ label lunch:
     s "you spot the surgeons you worked with before."
     menu:
         "sit with them":
+            $ freinds = True
             jump lunch_f
         "stay where you are":
             s "you eat your lunch, alone."
@@ -518,6 +517,12 @@ label post_lunch:
                 s "you get out your phone and just doomscroll on your phone."
                 s "you loose a few brain cells, but who cares!"
                 jump cafe
+    else:
+        s "as you walk out, dr richards brushes past you and slips a note into your pocket."
+        s "meet us at the coffee at 5pm."
+        s "you wait around until it is time, and walk over to the cafe."
+        jump cafe
+
 label cafe:
     scene bg reception with fade
     s "it is 5, and dr richards and dr armstrong walk through the door."
@@ -579,6 +584,7 @@ label cafe:
     b "what happened? the police are keeping it confidential."
     menu:
         "Lie":
+            $ honesty -= 1
             s "I don't really know. We just caught up for coffee, and then a shooter came I guess."
             b "the state of america at the moment"
             s "yes. It is devastating."
@@ -588,6 +594,7 @@ label cafe:
             jump day2
 
         "Tell the truth":
+            $ honesty += 1
             s "they wanted to meet me to tell me something."
             b "and, what did they tell you."
             s "nothing. she got murdered before she could tell me."
@@ -716,8 +723,8 @@ label day2:
     r "I'm not weird."
     s "you walk over to the client meeting spot. The client is chris hemsworth!"
     s "hello sir, my name is sonny and I will be taking through your peptide tint therapy."
-    c "amazing mate! Lets get this."
-    c "I'm doing this with my daughter, is that okay."
+    ch "amazing mate! Lets get this."
+    ch "I'm doing this with my daughter, is that okay."
     s "that is fine."
     s "you lead them into the welness studio, get them comfortable and sitting down, and begin the treatment."
     s "you take chris, and dr richards takes his daughter to compelete the treatment"
@@ -725,19 +732,19 @@ label day2:
     s "unlike your last treatment, this one goes less smoother."
     s "it turns out chris is scared of needles."
     s "you keep apologising, even though it is not your fault."
-    c "no, don't worry mate, this is my fault. I shouldn't have said yes when India brought it up."
+    ch "no, don't worry mate, this is my fault. I shouldn't have said yes when India brought it up."
     i "sorry dad."
-    c "no its also not your fault, its your birthday,  love."
+    ch "no its also not your fault, its your birthday,  love."
     s "you keep working through the treatment, until eveutnally both of you are finished."
     r "would you guys like a free treatment in the immerse studio?"
-    c "whats that?"
+    ch "whats that?"
     r "it is our immersive studio that brings your body into balance. It really a magical experience."
-    c "what do you think, india?"
+    ch "what do you think, india?"
     r "unfortunatley the immerse studio is 18+. But don't worry we will take inda to do something special while doing it."
-    c "how long does it take?"
+    ch "how long does it take?"
     r "around an hour."
     i "you should do it dad."
-    c "Okay, I'm listening to india today, so I guess that is what we are doing!"
+    ch "Okay, I'm listening to india today, so I guess that is what we are doing!"
     r "good to hear."
     r "sonny will take india."
     s "you take india, and ask her what she wants to do."
@@ -884,16 +891,16 @@ label lunchies:
         s "thanks for taking me to work!"
         r "i am not taking you to work. Follow me."
         s "you walk inside, as dr richards takes you to the immerse therapy room, and instructs you to go in"
-        scene white with vpunch
-        scene black with vpunch
-        scene white with vpunch
-        scene black with vpunch
+        scene bg white with vpunch
+        scene bg black with vpunch
+        scene bg white with vpunch
+        scene bg black with vpunch
         r "Sonny, wake up"
         s "you hear her voice, but you can't"
-        scene white with vpunch
-        scene black with vpunch
-        scene white with vpunch
-        scene black with vpunch
+        scene bg white with vpunch
+        scene bg black with vpunch
+        scene bg white with vpunch
+        scene bg black with vpunch
         s "you slowly gain conciousness"
         r "Sonny! We have to get out of here."
         s "what happend?"
@@ -919,6 +926,7 @@ label lunchies:
         s "what do you respond with"
         menu:
             "say you will die as long as you save lives":
+                $ courage += 1
                 s "i want to sacrifice myself"
                 r "call the police"
                 jump big_choice
@@ -940,7 +948,8 @@ label lunchies:
                 s "its useless. I want to help, but I don't see the point if I am going to die for so reason."
                 r "just try"
                 jump big_choice
-jump big_choice:
+
+label big_choice:
     s "you get out your phone, hands trembling."
     s "you open the phone app"
     s "you type in"
@@ -956,7 +965,7 @@ jump big_choice:
     p "and even if we were on your side, unfortunatley, you don't have any proof!"
     r "the police are corrupt sonny. Great."
     s "you hang up the phone."
-    p "what can we do now?"
+    r "what can we do now?"
     r "I don't know. I'm giving up."
     s "How long have you known."
     r "I just found out a week ago. Why does it matter"
@@ -981,7 +990,5 @@ jump big_choice:
     s "you shove them away and sprint as fast as you can."
     s "you lock the door behind you, and take a mask and all the files."
     s "then you run outside of the window. You sprint away, and run to the police."
-
-
     return
 # end of the story nooooo
